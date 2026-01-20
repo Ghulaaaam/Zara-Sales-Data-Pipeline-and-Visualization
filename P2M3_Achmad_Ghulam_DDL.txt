@@ -1,0 +1,41 @@
+=================================================
+Milestone 3
+
+Nama  : Achmad Ghulam
+Batch : FTDS-034-HCK
+
+File ini berisi perintah SQL untuk membuat tabel
+penjualan Zara pada PostgreSQL serta proses insert
+data awal sebagai data source pipeline ETL.
+=================================================
+
+Link Dataset: https://www.kaggle.com/datasets/braniac2000/retail-dataset
+
+-- DDL Create Table --
+
+CREATE TABLE table_m3 (
+    "Product ID" VARCHAR(50),
+    "Product Position" VARCHAR(50),
+    "Promotion" VARCHAR(10),
+    "Product Category" VARCHAR(50),
+    "Seasonal" VARCHAR(10),
+    "Sales Volume" VARCHAR(50),
+    "brand" VARCHAR(50),
+    "url" TEXT,
+    "sku" VARCHAR(100),
+    "name" TEXT,
+    "description" TEXT,
+    "price" VARCHAR(50),
+    "currency" VARCHAR(10),
+    "scraped_at" VARCHAR(100),
+    "terms" VARCHAR(50),
+    "section" VARCHAR(50)
+);
+
+-- DML Insert Data (Python + psycopg2) --
+
+\copy table_m3
+FROM '/Users/ghulaaaam/Downloads/data_penjualan_zara.csv'
+DELIMITER ';'
+CSV HEADER;
+

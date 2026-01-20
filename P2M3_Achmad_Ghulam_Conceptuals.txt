@@ -1,0 +1,13 @@
+1. Apa yang dimaksud dengan NoSQL?
+NoSQL adalah jenis database yang tidak menggunakan tabel relasional dan memiliki struktur data yang fleksibel, sehingga cocok untuk menyimpan data dalam jumlah besar dan tidak terstruktur.
+2. Kapan menggunakan NoSQL dan RDBMS?
+RDBMS digunakan untuk data terstruktur dan membutuhkan relasi yang kuat, sedangkan NoSQL digunakan ketika data tidak terstruktur, skemanya fleksibel, dan membutuhkan skalabilitas tinggi.
+3. Contoh 2 tools/platform NoSQL selain Elasticsearch dan keunggulannya
+- MongoDB, unggul dalam penyimpanan data berbasis dokumen yang fleksibel.
+- Cassandra, unggul dalam skalabilitas dan untuk data berukuran sangat besar.
+4. Apa yang Anda ketahui tentang Airflow?
+Airflow adalah tools untuk mengatur dan menjalankan workflow data secara terjadwal menggunakan konsep DAG, sehingga proses ETL dapat terstruktur dan mudah dimonitor.
+5. Apa yang Anda ketahui tentang Great Expectations?
+Great Expectations adalah tools untuk memvalidasi kualitas data dengan memastikan data memenuhi aturan dan asumsi sebelum digunakan atau disimpan.
+6. Apa yang Anda ketahui tentang Batch Processing?
+Batch Processing adalah metode pengolahan data secara berkala dalam jumlah besar, biasanya digunakan untuk ETL dan analisis data historis menggunakan tools seperti Airflow atau Spark.
